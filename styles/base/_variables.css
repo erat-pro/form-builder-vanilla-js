@@ -1,0 +1,74 @@
+:root {
+  /* Surfaces */
+  --efb-color-bg: #f4f4f4;
+  --efb-color-surface: #ffffff;
+  --efb-color-surface-2: #fafafa;
+  --efb-color-surface-muted: #ececec;
+  --efb-color-overlay: rgba(0, 0, 0, 0.4);
+
+  /* Text */
+  --efb-color-text: #1a1a1a;
+  --efb-color-text-muted: #555555;
+  --efb-color-text-subtle: #888888;
+  --efb-color-text-inverse: #ffffff;
+
+  /* Lines */
+  --efb-color-border: #d0d0d0;
+  --efb-color-border-strong: #aaaaaa;
+  --efb-color-focus: #9c4a3b;
+
+  /* Brand — warm rust */
+  --efb-color-brand-50: #faeae6;
+  --efb-color-brand-100: #f0cfc6;
+  --efb-color-brand-300: #c97f70;
+  --efb-color-brand-500: #9c4a3b;
+  --efb-color-brand-600: #7d3a2e;
+  --efb-color-brand-700: #5d2b22;
+
+  /* Feedback */
+  --efb-color-danger-50: #fbeaea;
+  --efb-color-danger-500: #c0392b;
+  --efb-color-danger-600: #a32f24;
+  --efb-color-success-500: #2a8a2a;
+
+  /* Spacing */
+  --efb-space-1: 0.25rem;
+  --efb-space-2: 0.5rem;
+  --efb-space-3: 0.75rem;
+  --efb-space-4: 1rem;
+  --efb-space-5: 1.25rem;
+  --efb-space-6: 1.5rem;
+  --efb-space-8: 2rem;
+  --efb-space-10: 2.5rem;
+
+  /* Radii — almost square */
+  --efb-radius-sm: 2px;
+  --efb-radius-md: 3px;
+  --efb-radius-lg: 3px;
+  --efb-radius-pill: 3px;
+  --efb-radius-card: 3px;
+
+  /* Type — system font stack */
+  --efb-font-sans:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  --efb-font-serif:
+    ui-serif, Georgia, "Iowan Old Style", "Times New Roman", serif;
+  --efb-font-mono:
+    ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --efb-font-size-xs: 0.75rem;
+  --efb-font-size-sm: 0.8125rem;
+  --efb-font-size-md: 0.9375rem;
+  --efb-font-size-lg: 1.0625rem;
+  --efb-line-height-tight: 1.3;
+  --efb-line-height-normal: 1.5;
+
+  /* Layout */
+  --efb-sidebar-width: 220px;
+  --efb-code-width: 360px;
+  --efb-header-height: 48px;
+
+  /* Motion */
+  --efb-transition-fast: 80ms ease;
+  --efb-transition-base: 120ms ease;
+}

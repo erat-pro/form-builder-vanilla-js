@@ -1,0 +1,84 @@
+.efb-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--efb-space-2);
+  padding: 4px var(--efb-space-3);
+  height: 28px;
+  background: var(--efb-color-surface);
+  border: 1px solid var(--efb-color-border-strong);
+  border-radius: var(--efb-radius-sm);
+  font-size: var(--efb-font-size-sm);
+  color: var(--efb-color-text);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.efb-button:hover {
+  background: var(--efb-color-surface-muted);
+}
+
+.efb-button:active {
+  background: var(--efb-color-border);
+}
+
+.efb-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.efb-button--primary {
+  background: var(--efb-color-brand-500);
+  color: var(--efb-color-text-inverse);
+  border-color: var(--efb-color-brand-600);
+}
+
+.efb-button--primary:hover {
+  background: var(--efb-color-brand-600);
+}
+
+.efb-button--ghost {
+  background: transparent;
+  border-color: var(--efb-color-border);
+  color: var(--efb-color-text-muted);
+}
+
+.efb-button--ghost:hover {
+  background: var(--efb-color-surface-muted);
+  color: var(--efb-color-text);
+}
+
+.efb-button--danger {
+  border-color: var(--efb-color-border-strong);
+  color: var(--efb-color-danger-600);
+}
+
+.efb-button--danger:hover {
+  background: var(--efb-color-danger-50);
+  border-color: var(--efb-color-danger-500);
+}
+
+/* Small text-only action buttons used inside cards. */
+.efb-link-btn {
+  background: none;
+  border: 0;
+  padding: 0 var(--efb-space-1);
+  color: var(--efb-color-brand-600);
+  font-size: var(--efb-font-size-xs);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.efb-link-btn:hover {
+  text-decoration: underline;
+}
+
+.efb-link-btn:disabled {
+  color: var(--efb-color-text-subtle);
+  cursor: not-allowed;
+  text-decoration: none;
+}
+
+.efb-link-btn--danger {
+  color: var(--efb-color-danger-600);
+}

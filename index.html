@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Embed Form Builder</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body class="efb-app" data-active-tab="builder">
+    <header class="efb-header">
+      <h1 class="efb-header__title">Embed Form Builder</h1>
+
+      <nav class="efb-tabs">
+        <button type="button" class="efb-tabs__tab efb-tabs__tab--active" data-tab="builder">
+          Builder
+        </button>
+        <button type="button" class="efb-tabs__tab" data-tab="code">
+          Embed code
+        </button>
+      </nav>
+    </header>
+
+    <main class="efb-main">
+      <aside class="efb-sidebar" data-efb-sidebar></aside>
+      <section class="efb-builder" data-efb-builder></section>
+      <aside class="efb-code" data-efb-code></aside>
+    </main>
+
+    <div class="efb-modal-root" id="efb-modal" data-open="false"></div>
+    <div class="efb-toast-root" id="efb-toasts"></div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

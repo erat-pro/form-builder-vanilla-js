@@ -1,0 +1,43 @@
+body {
+  font-family: var(--efb-font-sans);
+  font-size: var(--efb-font-size-sm);
+  line-height: var(--efb-line-height-normal);
+  color: var(--efb-color-text);
+  background: var(--efb-color-bg);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: var(--efb-line-height-tight);
+  font-weight: 600;
+  color: var(--efb-color-text);
+}
+
+h1 {
+  font-size: var(--efb-font-size-lg);
+}
+
+h2 {
+  font-size: var(--efb-font-size-md);
+}
+
+h3 {
+  font-size: var(--efb-font-size-sm);
+}
+
+p {
+  color: var(--efb-color-text-muted);
+}
+
+code,
+pre {
+  font-family: var(--efb-font-mono);
+  font-size: 0.8125rem;
+}
+
+::selection {
+  background: var(--efb-color-brand-100);
+  color: var(--efb-color-text);
+}
